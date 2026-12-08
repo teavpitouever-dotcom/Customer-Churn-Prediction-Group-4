@@ -1,0 +1,195 @@
+# Customer Churn Prediction
+
+## 1. Project Overview
+
+This project aims to predict customer churn in the telecommunications industry using Machine Learning techniques. The project will develop and compare multiple classification models to identify customers who are likely to leave the company.
+
+## 2. Business Question
+
+How can a telecommunications company identify customers who are likely to churn and use this information to improve customer retention?
+
+## 3. Project Objective
+
+The objective of this project is to build, evaluate, and compare different Machine Learning models to predict customer churn. The results will help the company identify high-risk customers and support better customer retention strategies.
+
+## 4. Dataset
+
+- **Dataset Name:** IBM Telco Customer Churn
+- **Dataset Source:** Kaggle
+- **Dataset Link:** [IBM Telco Customer Churn Dataset](https://www.kaggle.com/code/danishmubashar/telco-customer-churn-80-accuracy)
+- **Target Variable:** `Churn`
+
+The dataset contains customer information, services, account details, and billing information.
+
+## 5. Project Structure
+
+```text
+IBM-customer-churn-prediction/
+├── README.md
+├── requirements.txt
+├── data/
+│   ├── raw/
+│   │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+│   └── processed/
+│       ├── train.csv
+│       └── test.csv
+├── notebooks/
+│   ├── 01_eda_preprocessing.ipynb
+│   ├── 02_seng_kudoum_logistic_regression.ipynb
+│   ├── 02_pav_ratanak_decision_tree.ipynb
+│   ├── 02_soun_sikanun_random_forest.ipynb
+│   ├── 02_teav_pitou_svm.ipynb
+│   ├── 02_out_vichet_knn.ipynb
+│   └── 03_comparison.ipynb
+├── results/
+│   ├── seng_kudoum_logistic_regression.csv
+│   ├── pav_ratanak_decision_tree.csv
+│   ├── soun_sikanun_random_forest.csv
+│   ├── teav_pitou_svm.csv
+│   └── out_vichet_knn.csv
+├── models/
+│   └── best_model.joblib
+├── app/
+│   ├── app.py
+│   └── app_screenshot.png
+└── slides/
+    └── slides.pdf
+```
+
+## 6. How to Run the Notebooks
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/teavpitouever-dotcom/IBM-customer-churn-prediction.git
+cd IBM-customer-churn-prediction
+```
+
+### Step 2: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 3: Prepare the Dataset
+
+Download the IBM Telco Customer Churn dataset from the source link provided above.
+
+Place the original dataset inside:
+
+`data/raw/`
+
+### Step 4: Open the Notebooks
+
+Open the project using VS Code or Jupyter Notebook.
+
+Run the notebooks in the following order:
+
+1. `01_eda_preprocessing.ipynb` — Exploratory Data Analysis and preprocessing.
+2. Individual Machine Learning model notebooks — Model development and evaluation by each team member.
+3. `03_comparison.ipynb` — Compare all five Machine Learning models and identify the recommended model.
+
+Each notebook must run from top to bottom without errors using Restart and Run All.
+
+## 7. Demo Application
+
+The project will include a demo application developed using Streamlit.
+
+### How to Run
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app/app.py
+```
+
+The application will allow users to enter customer information and receive a customer churn prediction.
+
+### Demo Screenshot
+
+The screenshot of the working application will be added after the demo application is developed.
+
+![Customer Churn Prediction Demo](app/app_screenshot.png)
+
+*Figure 1: Customer Churn Prediction Demo Application.*
+
+## 8. Team Members and Contributions
+
+| Name | GitHub Username | Algorithm | Notebook | Shared Tasks |
+|---|---|---|---|---|
+| Seng Kudoum | TBD | Logistic Regression | `02_seng_kudoum_logistic_regression.ipynb` | EDA and preprocessing |
+| Pav Ratanak | TBD | Decision Tree | `02_pav_ratanak_decision_tree.ipynb` | Data cleaning |
+| Soun Sikanun | TBD | Random Forest | `02_soun_sikanun_random_forest.ipynb` | Feature engineering |
+| Teav Pitou | TBD | Support Vector Machine (SVM) | `02_teav_pitou_svm.ipynb` | Model evaluation and comparison |
+| Out Vichet | TBD | K-Nearest Neighbors (KNN) | `02_out_vichet_knn.ipynb` | Demo application and presentation |
+
+*GitHub usernames and shared tasks will be updated according to the team's actual contributions.*
+
+## 9. Results Summary
+
+Model evaluation results will be added after training and testing all five Machine Learning models.
+
+| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
+|---|---|---|---|---|---|
+| Logistic Regression | TBD | TBD | TBD | TBD | TBD |
+| Decision Tree | TBD | TBD | TBD | TBD | TBD |
+| Random Forest | TBD | TBD | TBD | TBD | TBD |
+| SVM | TBD | TBD | TBD | TBD | TBD |
+| KNN | TBD | TBD | TBD | TBD | TBD |
+
+### Recommended Model
+
+The recommended model will be selected based on the evaluation results and business objectives, especially its ability to identify customers who are likely to churn.
+
+### Business Recommendation
+
+The company can use the recommended model to identify high-risk customers and prioritize customer retention strategies, such as personalized offers, improved customer support, and contract incentives.
+
+## 10. AI Tools Used
+
+| AI Tool | Purpose |
+|---|---|
+| ChatGPT | Project guidance, understanding Machine Learning concepts, debugging assistance, and README documentation |
+
+The team will disclose AI assistance honestly. All AI-generated suggestions will be reviewed, verified, and understood by the team members.
+
+## 11. Commit and Contribution Rules
+
+- Each member must commit their own notebook and results file using their own GitHub account.
+- Each member must make at least three meaningful commits on different days.
+- Members must commit regularly throughout the project. Do not upload all work on the last day.
+- Commit messages must clearly describe the work completed.
+- Avoid vague commit messages such as `update` or `final`.
+- Use meaningful commit messages such as:
+  - `Add Logistic Regression baseline model`
+  - `Tune SVM using grid search on C and gamma`
+  - `Evaluate Random Forest using F1-score and ROC-AUC`
+- In shared notebooks, write in Markdown cells who completed each part.
+- Every notebook must run from top to bottom without errors using Restart and Run All.
+- The lecturer will check the GitHub commit history to verify individual contributions.
+- A member with no commits of their own will receive zero for the individual GitHub criterion.
+
+## 12. Tools and Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+- Streamlit
+- Git and GitHub
+
+## 13. Presentation
+
+The final presentation slides will be available in:
+
+`slides/slides.pdf`
+
