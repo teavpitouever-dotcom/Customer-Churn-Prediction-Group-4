@@ -36,6 +36,7 @@ IBM-customer-churn-prediction/
 ├── notebooks/
 │   ├── 01_eda_preprocessing.ipynb
 │   ├── 02_dummy_baseline_model.ipynb
+│   ├── 02_seng_kudoum_logistic_regression.ipynb
 │   ├── 02_pav_ratanak_decision_tree.ipynb
 │   ├── 02_soun_sikanun_random_forest.ipynb
 │   ├── 02_teav_pitou_svm.ipynb
