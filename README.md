@@ -36,12 +36,12 @@ IBM-customer-churn-prediction/
 ├── notebooks/
 │   ├── 01_eda_preprocessing.ipynb
 │   ├── 02_dummy_baseline_model.ipynb
-│   ├── 02_seng_kudoum_logistic_regression.ipynb
-│   ├── 02_pav_ratanak_decision_tree.ipynb
-│   ├── 02_soun_sikanun_random_forest.ipynb
-│   ├── 02_teav_pitou_svm.ipynb
-│   ├── 02_out_vichet_knn.ipynb
-│   └── 03_comparison.ipynb
+│   ├── 03_seng_kudoum_logistic_regression.ipynb
+│   ├── 04_pav_ratanak_decision_tree.ipynb
+│   ├── 05_soun_sikanun_random_forest.ipynb
+│   ├── 06_teav_pitou_svm.ipynb
+│   ├── 07_out_vichet_knn.ipynb
+│   └── 08_comparison.ipynb
 ├── results/
 │   ├── seng_kudoum_logistic_regression.csv
 │   ├── pav_ratanak_decision_tree.csv
