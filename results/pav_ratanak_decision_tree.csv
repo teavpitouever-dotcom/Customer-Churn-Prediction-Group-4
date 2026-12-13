@@ -1,0 +1,2 @@
+model,best_params,train_f1,cv_f1,test_f1,accuracy,precision,recall,roc_auc,training_time_sec
+Decision Tree,"{""class_weight"": ""balanced"", ""criterion"": ""entropy"", ""max_depth"": 8, ""min_samples_leaf"": 50}",0.649,0.6201,0.6201,0.7452,0.5131,0.7834,0.8339,43.45
