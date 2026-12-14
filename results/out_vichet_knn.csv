@@ -1,0 +1,2 @@
+Model,Author,Best_Params,Train_F1,CV_F1,Test_F1,Accuracy,Precision,Recall,ROC-AUC,Train_Time_s
+KNN,Out Vichet,"n_neighbors=33, weights=uniform, metric=euclidean",0.6233,0.6063,0.5683,0.7736,0.5753,0.5615,0.8274,0.0092
