@@ -54,7 +54,7 @@ IBM-customer-churn-prediction/
 │   ├── app.py
 │   └── app_screenshot.png
 └── slides/
-    └── slides.pdf
+    └── Customer Churn Prediction.pdf
 ```
 
 ## 6. How to Run the Notebooks
@@ -124,11 +124,11 @@ The screenshot of the working application will be added after the demo applicati
 
 | Name | GitHub Username | Algorithm | Notebook | Shared Tasks |
 |---|---|---|---|---|
-| Seng Kudoum | TBD | Logistic Regression | `02_seng_kudoum_logistic_regression.ipynb` | EDA and preprocessing |
-| Pav Ratanak | TBD | Decision Tree | `02_pav_ratanak_decision_tree.ipynb` | Data cleaning |
-| Soun Sikanun | TBD | Random Forest | `02_soun_sikanun_random_forest.ipynb` | Feature engineering |
-| Teav Pitou | TBD | Support Vector Machine (SVM) | `02_teav_pitou_svm.ipynb` | Model evaluation and comparison |
-| Out Vichet | TBD | K-Nearest Neighbors (KNN) | `02_out_vichet_knn.ipynb` | Demo application and presentation |
+| Seng Kudoum | sengkudoum-bit | Logistic Regression | `02_seng_kudoum_logistic_regression.ipynb` | EDA and preprocessing, introduction, demo app, slides|
+| Pav Ratanak | ratanakPav | Decision Tree | `02_pav_ratanak_decision_tree.ipynb` | Data cleaning,EDA and preprocessing, data collection, feature engineering, sildes |
+| Soun Sikanun | sikanun3-code | Random Forest | `02_soun_sikanun_random_forest.ipynb` | Feature engineering,EDA and preprocessing, dataset, slides |
+| Teav Pitou | teavpitouever-dotcom | Support Vector Machine (SVM) | `02_teav_pitou_svm.ipynb` | Model evaluation and comparison,EDA and preprocessing, comparison each model, spliting data, recommendations, slides  |
+| Out Vichet | Vichetgrande10-alt | K-Nearest Neighbors (KNN) | `02_out_vichet_knn.ipynb` | Demo application and presentation,EDA and preprocessing, tran/test data, encoding, slides |
 
 *GitHub usernames and shared tasks will be updated according to the team's actual contributions.*
 
@@ -138,11 +138,11 @@ Model evaluation results will be added after training and testing all five Machi
 
 | Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
 |---|---|---|---|---|---|
-| Logistic Regression | TBD | TBD | TBD | TBD | TBD |
-| Decision Tree | TBD | TBD | TBD | TBD | TBD |
-| Random Forest | TBD | TBD | TBD | TBD | TBD |
-| SVM | TBD | TBD | TBD | TBD | TBD |
-| KNN | TBD | TBD | TBD | TBD | TBD |
+| Logistic Regression | 0.7417 | 0.5087  | 0.7861 | 0.6176 | 0.8404 |
+| Decision Tree | 0.7452 | 0.5131 | 0.7834 | 0.6201 | 0.8339 |
+| Random Forest | 0.7516 | 0.5212 | 0.7888 | 0.6277 | 0.843 |
+| SVM | 0.7942 | 0.6579 | 0.4679 | 0.6200 | 0.7952 |
+| KNN | 0.7736 | 0.5753 | 0.5615 | 0.5683 | 0.8274 |
 
 ### Recommended Model
 
@@ -156,7 +156,7 @@ The company can use the recommended model to identify high-risk customers and pr
 
 | AI Tool | Purpose |
 |---|---|
-| ChatGPT | Project guidance, understanding Machine Learning concepts, debugging assistance, and README documentation |
+| ChatGPT & Claud | Project guidance, understanding Machine Learning concepts, debugging assistance, and README documentation |
 
 The team will disclose AI assistance honestly. All AI-generated suggestions will be reviewed, verified, and understood by the team members.
 
@@ -192,5 +192,5 @@ The team will disclose AI assistance honestly. All AI-generated suggestions will
 
 The final presentation slides will be available in:
 
-`slides/slides.pdf`
+`Customer Churn Prediction.pdf`
 
