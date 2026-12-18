@@ -134,7 +134,7 @@ The project includes a demo application built with Streamlit. It lets users ente
 
 ### Demo Screenshot
 
-![Application Screenshort](images/demo.png)
+![app_screenshot.png](images/demo.png)
 
 *Figure 1: Customer Churn Prediction Demo Application.*
 
