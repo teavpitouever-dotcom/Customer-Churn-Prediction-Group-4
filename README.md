@@ -94,29 +94,48 @@ Each notebook must run from top to bottom without errors using Restart and Run A
 
 ## 7. Demo Application
 
-The project will include a demo application developed using Streamlit.
+The project includes a demo application built with Streamlit. It lets users enter customer information and get a churn prediction from the trained Logistic Regression model.
+
+### Features
+
+- **Single customer prediction:** enter a customer's profile, account, services and contract details to get the churn probability, a risk level (low, medium or high), the main factors behind the result, and suggested retention actions.
+- **Batch prediction:** upload a CSV file of customers to score them all at once, then download the results. The file does not need a `Churn` column, because that is what the model predicts.
+- **Example profiles:** load a ready-made customer from the sidebar to try the app quickly.
 
 ### How to Run
 
-Install the required dependencies:
+1. Install the required dependencies:
 
-```bash
-pip install -r requirements.txt
-```
+   ```
+   pip install -r requirements.txt
+   ```
 
-Run the application:
+2. Run the application from the project root:
 
-```bash
-streamlit run app/app.py
-```
+   ```
+   streamlit run app/app.py
+   ```
 
-The application will allow users to enter customer information and receive a customer churn prediction.
+3. Open `http://localhost:8501` in your browser if it does not open automatically.
+
+> **Windows:** if `pip` or `streamlit` is not recognized, use `python -m pip install -r requirements.txt` and `python -m streamlit run app/app.py` instead.
+
+### How to Use
+
+**Single customer**
+1. (Optional) Choose an example profile in the sidebar and click **Load this example**.
+2. Fill in the customer details.
+3. Click **Predict churn risk** to see the result.
+
+**Batch (CSV)**
+1. Open the **Upload CSV (batch)** tab and download the sample file if needed.
+2. Upload a CSV with the customer columns shown on the page.
+3. Review the scored table and download the predictions.
 
 ### Demo Screenshot
 
-The screenshot of the working application will be added after the demo application is developed.
-
-![Customer Churn Prediction Demo](app/app_screenshot.png)
+![<img width="1917" height="905" alt="image" src="https://github.com/user-attachments/assets/f9324240-c1c6-4b3d-ab4d-e819a4189ead" />
+](images/demo.png)
 
 *Figure 1: Customer Churn Prediction Demo Application.*
 
