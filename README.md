@@ -94,18 +94,6 @@ Each notebook must run from top to bottom without errors using Restart and Run A
 
 ## 7. Demo Application
 
-The project includes a demo application built with Streamlit. It lets users enter customer information and get a churn prediction from the trained Logistic Regression model.
-
-### Features
-
-- **Single customer prediction:** enter a customer's profile, account, services and contract details to get the churn probability, a risk level (low, medium or high), the main factors behind the result, and suggested retention actions.
-- **Batch prediction:** upload a CSV file of customers to score them all at once, then download the results. The file does not need a `Churn` column, because that is what the model predicts.
-- **Example profiles:** load a ready-made customer from the sidebar to try the app quickly.
-
-### How to Run
-
-## Demo Application
-
 The project includes a Streamlit demo application. Users can enter customer information and get a churn prediction from the trained Logistic Regression model, or upload a CSV file to score many customers at once.
 
 ### How to Run (from the GitHub ZIP)
