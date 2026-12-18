@@ -134,8 +134,7 @@ The project includes a demo application built with Streamlit. It lets users ente
 
 ### Demo Screenshot
 
-![<img width="1917" height="905" alt="image" src="https://github.com/user-attachments/assets/f9324240-c1c6-4b3d-ab4d-e819a4189ead" />
-](images/demo.png)
+![Application Screenshort](images/demo.png)
 
 *Figure 1: Customer Churn Prediction Demo Application.*
 
