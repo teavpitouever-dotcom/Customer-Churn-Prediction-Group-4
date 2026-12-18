@@ -96,27 +96,28 @@ Each notebook must run from top to bottom without errors using Restart and Run A
 
 The project includes a Streamlit demo application. Users can enter customer information and get a churn prediction from the trained Logistic Regression model, or upload a CSV file to score many customers at once.
 
+### Requirements
+
+- Python 3.10 or newer, with `python` available in the terminal (check with `python --version`)
+- The packages listed in `requirements.txt`
+
 ### How to Run (from the GitHub ZIP)
 
 **1. Download and extract**
 
 On the GitHub page, click **Code → Download ZIP**, then right-click the downloaded file and choose **Extract All**. This creates a folder named `Customer-Churn-Prediction-Group-4-main`.
 
-**2. Install Python**
-
-Install Python 3.10 or newer from https://www.python.org/downloads/. On the first installer screen, tick **"Add python.exe to PATH"**.
-
-**3. Open a terminal in the project folder**
+**2. Open a terminal in the project folder**
 
 Open the extracted `Customer-Churn-Prediction-Group-4-main` folder (the one that contains `requirements.txt`). Click the folder's address bar, type `powershell`, and press Enter.
 
-**4. Install the dependencies**
+**3. Install the dependencies**
 
 ```
 python -m pip install -r requirements.txt
 ```
 
-**5. Start the app**
+**4. Start the app**
 
 ```
 python -m streamlit run app/app.py
@@ -147,8 +148,6 @@ The app opens in your browser at `http://localhost:8501`. If it does not, open t
 | Version warning or error when loading the model | Run `python -m pip install -r requirements.txt` to install the exact `scikit-learn` version the model was trained with |
 
 ### Demo Screenshot
-
-
 ![app_screenshot.png](app_screenshot.png)
 
 *Figure 1: Customer Churn Prediction Demo Application.*
