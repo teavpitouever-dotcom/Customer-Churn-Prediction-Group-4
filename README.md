@@ -148,7 +148,8 @@ The app opens in your browser at `http://localhost:8501`. If it does not, open t
 | Version warning or error when loading the model | Run `python -m pip install -r requirements.txt` to install the exact `scikit-learn` version the model was trained with |
 
 ### Demo Screenshot
-![app_screenshot.png](app_screenshot.png)
+<img width="1917" height="905" alt="app_screenshot" src="https://github.com/user-attachments/assets/227e7ab4-ff58-4ee3-9a01-a7bf629e5407" />
+
 
 *Figure 1: Customer Churn Prediction Demo Application.*
 
