@@ -104,35 +104,62 @@ The project includes a demo application built with Streamlit. It lets users ente
 
 ### How to Run
 
-1. Install the required dependencies:
+## Demo Application
 
-   ```
-   pip install -r requirements.txt
-   ```
+The project includes a Streamlit demo application. Users can enter customer information and get a churn prediction from the trained Logistic Regression model, or upload a CSV file to score many customers at once.
 
-2. Run the application from the project root:
+### How to Run (from the GitHub ZIP)
 
-   ```
-   streamlit run app/app.py
-   ```
+**1. Download and extract**
 
-3. Open `http://localhost:8501` in your browser if it does not open automatically.
+On the GitHub page, click **Code → Download ZIP**, then right-click the downloaded file and choose **Extract All**. This creates a folder named `Customer-Churn-Prediction-Group-4-main`.
 
-> **Windows:** if `pip` or `streamlit` is not recognized, use `python -m pip install -r requirements.txt` and `python -m streamlit run app/app.py` instead.
+**2. Install Python**
+
+Install Python 3.10 or newer from https://www.python.org/downloads/. On the first installer screen, tick **"Add python.exe to PATH"**.
+
+**3. Open a terminal in the project folder**
+
+Open the extracted `Customer-Churn-Prediction-Group-4-main` folder (the one that contains `requirements.txt`). Click the folder's address bar, type `powershell`, and press Enter.
+
+**4. Install the dependencies**
+
+```
+python -m pip install -r requirements.txt
+```
+
+**5. Start the app**
+
+```
+python -m streamlit run app/app.py
+```
+
+The app opens in your browser at `http://localhost:8501`. If it does not, open that address yourself. To stop the app, press `Ctrl+C` in the terminal.
+
+> **macOS / Linux:** use `python3` instead of `python`.
 
 ### How to Use
 
 **Single customer**
 1. (Optional) Choose an example profile in the sidebar and click **Load this example**.
 2. Fill in the customer details.
-3. Click **Predict churn risk** to see the result.
+3. Click **Predict churn risk** to see the churn probability, risk level, main factors and suggested retention actions.
 
 **Batch (CSV)**
 1. Open the **Upload CSV (batch)** tab and download the sample file if needed.
-2. Upload a CSV with the customer columns shown on the page.
+2. Upload a CSV with the customer columns shown on the page. A `Churn` column is not needed.
 3. Review the scored table and download the predictions.
 
+### Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| `pip` or `streamlit` is not recognized | Use `python -m pip ...` and `python -m streamlit ...` as shown above |
+| `FileNotFoundError` for `best_model.joblib` | Run the command from the project folder and keep the folder structure unchanged |
+| Version warning or error when loading the model | Run `python -m pip install -r requirements.txt` to install the exact `scikit-learn` version the model was trained with |
+
 ### Demo Screenshot
+
 
 ![app_screenshot.png](app_screenshot.png)
 
